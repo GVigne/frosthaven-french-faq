@@ -2,7 +2,7 @@
 
 # **ERRATA NON OFFICIEL DE LA VF DE FROSTHAVEN**
 
-*Dernière mise à jour le 8 octobre 2026*
+*Dernière mise à jour le 28 novembre 2026*
 
 1. <a href="#page_3">Livret de règles</a>
 1. <a href="#page_10">Livret des énigmes</a>
@@ -134,6 +134,8 @@ La bonne formulation pour cette carte serait, dans le cas Rapide, «*traitez tou
 ![divider](/assets/images/divider.png)
 
 ## <a name="page_9" class="page-number">4.0</a> Scénarios
+
+**Section 43.4** La récompense de cette section est erronée. À la place, la récompense devrait être <span class="hidden">«*Le personnage ayant pillé le pion Butin gagne X pièces d'or, où X est le taux de change pour un scénario de niveau NS+1.*»</span>
 
 **Scénario 7 - Section 7.2 -** <span class="hidden"> Au début du cinquième round, générez un Cadavre Gelé sur **c** et non sur **b**.</span>
 
